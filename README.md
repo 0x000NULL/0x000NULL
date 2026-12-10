@@ -1,0 +1,35 @@
+# Ethan Aldrich
+
+## Fruit Basket
+
+Fruit Basket: 14 console emulators and one launcher for Windows, macOS and Linux; no BIOS files needed.
+
+[![Download the Fruit Basket launcher](https://img.shields.io/badge/download-Fruit%20Basket%20launcher-c0392b)](https://projects.ethanaldrich.net/fruit-basket/launcher/)
+
+| Fruit | Console | Repo |
+|---|---|---|
+| Pomegranate | PlayStation 2 | [pomegranate](https://github.com/0x000NULL/pomegranate) |
+| Strawberry | Game Boy Advance | [strawberry](https://github.com/0x000NULL/strawberry) |
+| Fig | PlayStation | [fig](https://github.com/0x000NULL/fig) |
+| Starfruit | Nintendo 64 | [starfruit](https://github.com/0x000NULL/starfruit) |
+| Crabapple | NES / Famicom | [crabapple](https://github.com/0x000NULL/crabapple) |
+| Mulberry | SNES / Super Famicom | [mulberry](https://github.com/0x000NULL/mulberry) |
+| Olive | Game Boy / Game Boy Color | [olive](https://github.com/0x000NULL/olive) |
+| Pear | Nintendo DS | [pear](https://github.com/0x000NULL/pear) |
+| Plum | Genesis / Mega Drive | [plum](https://github.com/0x000NULL/plum) |
+| Kumquat | PSP | [kumquat](https://github.com/0x000NULL/kumquat) |
+| Cherry | Master System / Game Gear | [cherry](https://github.com/0x000NULL/cherry) |
+| Kiwi | PC Engine / TurboGrafx-16 | [kiwi](https://github.com/0x000NULL/kiwi) |
+| Durian | Neo Geo | [durian](https://github.com/0x000NULL/durian) |
+| Coconut | Atari 2600 | [coconut](https://github.com/0x000NULL/coconut) |
+
+## GTA VI tools
+
+- [ViceHook](https://github.com/0x000NULL/vicehook): a script hook, .asi plugin loader and ViceMenu mod menu (trainer) for GTA VI story mode on Xbox Series under VIctory.
+- [vicerpf](https://github.com/0x000NULL/vicerpf): an OpenIV-style tool for GTA VI's RPF9 archives: list, extract, search, mount, convert and repack.
+- [GTA VI save editor](https://projects.ethanaldrich.net/gta6-save-editor/): edit GTA VI story saves in your browser, nothing to install.
+
+## Links
+
+- https://projects.ethanaldrich.net
+- https://ethanaldrich.org
