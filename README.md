@@ -29,7 +29,12 @@ Fruit Basket: 14 console emulators and one launcher for Windows, macOS and Linux
 - [vicerpf](https://github.com/0x000NULL/vicerpf): an OpenIV-style tool for GTA VI's RPF9 archives: list, extract, search, mount, convert and repack.
 - [GTA VI save editor](https://projects.ethanaldrich.net/gta6-save-editor/): edit GTA VI story saves in your browser, nothing to install.
 
+## Engine simulation
+
+[PISTON engine simulator](https://pistonsim.com/): a free, physics-based engine simulator and virtual dyno for 64-bit Windows.
+
 ## Links
 
 - https://projects.ethanaldrich.net
 - https://ethanaldrich.org
+- https://pistonsim.com
