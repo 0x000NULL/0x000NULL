@@ -2,7 +2,7 @@
 
 ## Fruit Basket
 
-Fruit Basket: 15 console emulators and one launcher for Windows, macOS and Linux; no BIOS files needed.
+Fruit Basket is 15 console emulators and one launcher for Windows, macOS and Linux. None of them need a BIOS file.
 
 [![Download the Fruit Basket launcher](https://img.shields.io/badge/download-Fruit%20Basket%20launcher-c0392b)](https://projects.ethanaldrich.net/fruit-basket/launcher/)
 
@@ -22,16 +22,17 @@ Fruit Basket: 15 console emulators and one launcher for Windows, macOS and Linux
 | Kiwi | PC Engine / TurboGrafx-16 | [kiwi](https://github.com/0x000NULL/kiwi) |
 | Durian | Neo Geo | [durian](https://github.com/0x000NULL/durian) |
 | Coconut | Atari 2600 | [coconut](https://github.com/0x000NULL/coconut) |
+| Peach | Sega Saturn (early preview) | [peach](https://github.com/0x000NULL/peach) |
 
 ## GTA VI tools
 
-- [ViceHook](https://github.com/0x000NULL/vicehook): a script hook, .asi plugin loader and ViceMenu mod menu (trainer) for GTA VI story mode on Xbox Series under VIctory.
-- [vicerpf](https://github.com/0x000NULL/vicerpf): an OpenIV-style tool for GTA VI's RPF9 archives: list, extract, search, mount, convert and repack.
-- [GTA VI save editor](https://projects.ethanaldrich.net/gta6-save-editor/): edit GTA VI story saves in your browser, nothing to install.
+- [ViceHook](https://github.com/0x000NULL/vicehook) is a script hook, .asi plugin loader and mod menu (ViceMenu) for GTA VI story mode on Xbox Series, under any Xbox compatibility layer.
+- [vicerpf](https://github.com/0x000NULL/vicerpf) is an OpenIV-style tool for GTA VI's RPF9 archives: list, extract, search, mount, convert and repack.
+- The [GTA VI save editor](https://projects.ethanaldrich.net/gta6-save-editor/) edits GTA VI story saves in your browser, with nothing to install.
 
 ## Engine simulation
 
-[PISTON engine simulator](https://pistonsim.com/): a free, physics-based engine simulator and virtual dyno for 64-bit Windows.
+[PISTON](https://pistonsim.com/) is a free, physics-based engine simulator and virtual dyno for 64-bit Windows.
 
 ## Links
 
