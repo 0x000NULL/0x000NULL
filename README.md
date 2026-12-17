@@ -51,6 +51,11 @@ Fruit Basket is 15 console emulators and one launcher for Windows, macOS and Lin
 ## Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [A Neo Geo BIOS written from scratch](https://ethanaldrich.org/blog/durian-neo-geo-bios)
+- [Deploying GLPI for IT Service Management](https://ethanaldrich.org/blog/glpi-deploy)
+- [Reverse-engineering GTA VI&#39;s save files](https://ethanaldrich.org/blog/gta6-save-format)
+- [Setting up Proxmox from Scratch](https://ethanaldrich.org/blog/homelab-setup)
+- [Honda Beat K24 Swap Progress Log](https://ethanaldrich.org/blog/k24-swap)
 <!-- BLOG-POST-LIST:END -->
 
 More at [ethanaldrich.org/blog](https://ethanaldrich.org/blog).
