@@ -1,4 +1,18 @@
-# Ethan Aldrich
+<h1 align="center">Ethan Aldrich</h1>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=0x000NULL&label=Profile%20views&color=c0392b&style=flat-square" alt="Profile views" />
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=rust,cpp,c,ts,swift,py,lua,kotlin&perline=8" alt="Rust, C++, C, TypeScript, Swift, Python, Lua, Kotlin" />
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-rainbow.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-green.svg" />
+  <img alt="3D contribution graph" src="profile-3d-contrib/profile-green.svg" />
+</picture>
 
 ## Fruit Basket
 
@@ -34,8 +48,23 @@ Fruit Basket is 15 console emulators and one launcher for Windows, macOS and Lin
 
 [PISTON](https://pistonsim.com/) is a free, physics-based engine simulator and virtual dyno for 64-bit Windows.
 
+## Writing
+
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
+
+More at [ethanaldrich.org/blog](https://ethanaldrich.org/blog).
+
 ## Links
 
 - https://projects.ethanaldrich.net
 - https://ethanaldrich.org
 - https://pistonsim.com
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0x000NULL/0x000NULL/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/0x000NULL/0x000NULL/output/github-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/0x000NULL/0x000NULL/output/github-snake.svg" />
+  </picture>
+</p>
