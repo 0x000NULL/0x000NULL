@@ -42,7 +42,7 @@ Fruit Basket is 15 console emulators and one launcher for Windows, macOS and Lin
 
 - [ViceHook](https://github.com/0x000NULL/vicehook) is a script hook, .asi plugin loader and mod menu (ViceMenu) for GTA VI story mode on Xbox Series, under any Xbox compatibility layer.
 - [vicerpf](https://github.com/0x000NULL/vicerpf) is an OpenIV-style tool for GTA VI's RPF9 archives: list, extract, search, mount, convert and repack.
-- The [GTA VI save editor](https://projects.ethanaldrich.net/gta6-save-editor/) edits GTA VI story saves in your browser, with nothing to install.
+- The [GTA VI save editor](https://vicehook.com/save-editor/) edits GTA VI story saves in your browser, with nothing to install.
 
 ## Engine simulation
 
